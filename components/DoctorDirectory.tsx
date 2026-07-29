@@ -50,6 +50,7 @@ export function DoctorDirectory({ onSelectDoctor }: DoctorDirectoryProps) {
       reviews: 248,
       schedule: "Senin - Sabtu (08:00 - 14:00)",
       image: "/doctors/dr-angi-permana.jpg",
+      objectPos: "object-[center_15%]",
     },
   ];
 
@@ -104,7 +105,7 @@ export function DoctorDirectory({ onSelectDoctor }: DoctorDirectoryProps) {
                   <img
                     src={doc.image}
                     alt={doc.name}
-                    className="h-full w-full object-cover object-top group-hover:scale-105 transition duration-500"
+                    className={`h-full w-full object-cover ${doc.objectPos || "object-top"} group-hover:scale-105 transition duration-500`}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
                   <span className="absolute bottom-3 left-3 text-[10px] font-bold text-white bg-blue-600 px-2.5 py-0.5 rounded-full shadow-sm">
