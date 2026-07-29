@@ -33,7 +33,7 @@ export function BookingWizard({ onSuccess }: BookingWizardProps) {
     "Bedah Umum (General Surgery)": ["Dr. Sarah Wijaya, Sp.B", "Dr. Hendra Gunawan, Sp.B"],
     "Penyakit Dalam (Oncology Care)": ["Dr. Ratna Sari, Sp.PD-KHOM", "Dr. Marcus Lee, Sp.PD"],
     "Spesialis Jantung (Cardiology)": ["Dr. Adrian Pratama, Sp.JP", "Dr. Linda Hartono, Sp.JP"],
-    "Spesialis Anak (Pediatrics)": ["Dr. Maya Putri, Sp.A", "Dr. Rizky Ramadhan, Sp.A"],
+    "Spesialis Anak (Pediatrics)": ["Dr. Angi Permana, Sp.A", "Dr. Rizky Ramadhan, Sp.A"],
   };
 
   function handleSubmit(e: React.FormEvent) {

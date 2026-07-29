@@ -42,14 +42,14 @@ export function DoctorDirectory({ onSelectDoctor }: DoctorDirectoryProps) {
       image: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=400",
     },
     {
-      name: "Dr. Maya Putri, Sp.A",
+      name: "Dr. Angi Permana, Sp.A",
       dept: "Spesialis Anak",
-      title: "Spesialis Kesehatan & Tumbuh Kembang Anak",
-      exp: "11+ Tahun",
-      rating: "4.92",
-      reviews: 165,
-      schedule: "Senin - Sabtu (08:00 - 13:00)",
-      image: "https://images.unsplash.com/photo-1594824813566-8185b3774061?auto=format&fit=crop&q=80&w=400",
+      title: "Konsultan Utama & Spesialis Anak Senior",
+      exp: "15+ Tahun",
+      rating: "5.0",
+      reviews: 248,
+      schedule: "Senin - Sabtu (08:00 - 14:00)",
+      image: "/doctors/dr-angi-permana.jpg",
     },
   ];
 
